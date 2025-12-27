@@ -1,0 +1,116 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:Inter,Arial}
+body{background:#0b1220;color:#e5e7eb}
+
+/* NAVBAR */
+.nav{
+  background:#020617;
+  padding:14px 22px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  border-bottom:1px solid #1e293b
+}
+.nav b{color:#38bdf8;font-size:15px}
+.nav a{
+  color:#cbd5f5;
+  margin-left:16px;
+  text-decoration:none;
+  font-size:13px
+}
+.nav a:hover{color:#38bdf8}
+
+/* CONTAINER */
+.box{
+  max-width:440px;
+  margin:60px auto;
+  background:#020617;
+  border:1px solid #1e293b;
+  border-radius:10px;
+  padding:22px
+}
+
+h1,h2{
+  text-align:center;
+  color:#38bdf8;
+  margin-bottom:16px;
+  font-size:18px
+}
+
+/* INPUT */
+input,select,textarea{
+  width:100%;
+  margin-top:8px;
+  padding:12px;
+  background:#020617;
+  border:1px solid #1e293b;
+  border-radius:6px;
+  color:#e5e7eb;
+  font-size:13px
+}
+textarea{resize:none;height:90px}
+
+/* BUTTON */
+button{
+  width:100%;
+  margin-top:16px;
+  padding:12px;
+  background:linear-gradient(135deg,#2563eb,#38bdf8);
+  border:none;
+  border-radius:6px;
+  color:#fff;
+  font-weight:bold;
+  cursor:pointer
+}
+button:hover{opacity:.9}
+
+/* CARD */
+.card{
+  background:#020617;
+  border:1px solid #1e293b;
+  border-radius:8px;
+  padding:14px;
+  margin-top:12px;
+  font-size:13px
+}
+
+/* INFO */
+.info{
+  background:#020617;
+  border:1px dashed #1e293b;
+  border-radius:6px;
+  padding:12px;
+  margin-top:12px;
+  font-size:12px
+}
+.info b{color:#38bdf8}
+
+/* BADGE */
+.badge{
+  padding:4px 8px;
+  border-radius:5px;
+  font-size:11px;
+  font-weight:bold
+}
+.pending{background:#facc15;color:#000}
+.processing{background:#38bdf8;color:#000}
+.success{background:#22c55e;color:#000}
+.cancel{background:#ef4444;color:#fff}
+
+/* DASHBOARD GRID */
+.grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:12px
+}
+.grid a{
+  display:block;
+  text-align:center;
+  padding:16px;
+  border-radius:8px;
+  border:1px solid #1e293b;
+  background:#020617;
+  color:#e5e7eb;
+  text-decoration:none;
+  font-size:13px
+}
+.grid a:hover{border-color:#38bdf8;color:#38bdf8}
